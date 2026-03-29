@@ -13,7 +13,8 @@
       "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://cdn.jsdelivr.net/npm/markmap-lib@0.18.12/dist/browser/index.min.js\")",
       "Bash(curl -s \"https://cdn.jsdelivr.net/npm/markmap-view@0.18.12/dist/browser/index.min.js\")",
       "Bash(curl -s \"https://registry.npmjs.org/markmap-lib/0.18.12\")",
-      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(json.dumps\\({k:d.get\\(k\\) for k in [''''name'''',''''version'''',''''description'''',''''main'''',''''browser'''',''''exports'''',''''dist'''']}, indent=2\\)\\)\")"
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(json.dumps\\({k:d.get\\(k\\) for k in [''''name'''',''''version'''',''''description'''',''''main'''',''''browser'''',''''exports'''',''''dist'''']}, indent=2\\)\\)\")",
+      "WebFetch(domain:markmap.js.org)"
     ],
     "additionalDirectories": [
       "/tmp"

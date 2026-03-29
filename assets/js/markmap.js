@@ -22,6 +22,9 @@
       let elem = document.getElementById("markmap-svg-" + currentNum);
       elem.style.width = "100%";
       elem.style.height = "400px";
+      if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+        elem.classList.add("markmap-dark");
+      }
       const mm = new markmap.Markmap(elem, null);
       if (data) {
         mm.setData(normalizeNode(data));
