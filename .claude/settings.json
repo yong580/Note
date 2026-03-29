@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:registry.npmjs.org)",
+      "Bash(curl -s \"https://registry.npmjs.org/markmap-view\")",
+      "Bash(python3 -c \"import sys,json; data=json.load\\(sys.stdin\\); versions=list\\(data[''''versions''''].keys\\(\\)\\); print\\(''''dist-tags:'''', data[''''dist-tags'''']\\); print\\(''''All versions count:'''', len\\(versions\\)\\); print\\(''''Last 20 versions:'''', versions[-20:]\\)\")",
+      "Bash(curl -s \"https://registry.npmjs.org/markmap-lib\")",
+      "Bash(python3 -c \":*)",
+      "WebFetch(domain:cdn.jsdelivr.net)",
+      "Bash(curl -sL \"https://cdn.jsdelivr.net/npm/markmap-view@0.14.3/dist/index.min.js\" -o /tmp/markmap-view.min.js)",
+      "Bash(curl -sL \"https://cdn.jsdelivr.net/npm/markmap-lib@0.14.3/dist/browser/index.min.js\" -o /tmp/markmap-lib.min.js)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://cdn.jsdelivr.net/npm/markmap-view@0.18.12/dist/browser/index.min.js\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://cdn.jsdelivr.net/npm/markmap-lib@0.18.12/dist/browser/index.min.js\")",
+      "Bash(curl -s \"https://cdn.jsdelivr.net/npm/markmap-view@0.18.12/dist/browser/index.min.js\")",
+      "Bash(curl -s \"https://registry.npmjs.org/markmap-lib/0.18.12\")",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(json.dumps\\({k:d.get\\(k\\) for k in [''''name'''',''''version'''',''''description'''',''''main'''',''''browser'''',''''exports'''',''''dist'''']}, indent=2\\)\\)\")"
+    ],
+    "additionalDirectories": [
+      "/tmp"
+    ]
+  }
+}
